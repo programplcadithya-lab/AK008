@@ -1,0 +1,9 @@
+.banner {
+    background-image: url(/Adithya/);
+    background-size: cover;
+    padding: 350px 0;
+}
+#bg-col {
+    width:300px;
+    background-color: gray;
+}
